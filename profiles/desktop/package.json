@@ -1,0 +1,32 @@
+{
+  "name": "dsh-profile-desktop",
+  "private": true,
+  "dependencies": {
+    "@deepseek-ai/dsh-experimental-plugin-market-bundle": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-experimental-session-search": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-experimental-terminal-bundle": "0.2.2-rc.5",
+    "billion-context": "0.1.219",
+    "dsh-better-sidebar": "0.33.0",
+    "dsh-context": "0.91.0",
+    "dsh-pet": "0.4.12",
+    "dsh-whale-widget": "0.4.2",
+    "dshmarket": "^1.86.1"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "@deepseek-ai/dsh-experimental-plugin-market-bundle",
+        "dshmarket",
+        "dsh-pet",
+        "dsh-context",
+        "billion-context",
+        "dsh-better-sidebar",
+        "@deepseek-ai/dsh-experimental-terminal-bundle",
+        "dsh-whale-widget",
+        "@deepseek-ai/dsh-experimental-session-search"
+      ]
+    }
+  }
+}
