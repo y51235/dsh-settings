@@ -1,0 +1,13 @@
+# 默认忽略 .dsh 下所有内容，只放行设置文件
+/*
+!/AGENTS.md
+!/profiles/
+/profiles/*
+!/profiles/desktop/
+/profiles/desktop/*
+!/profiles/desktop/package.json
+!/profiles/desktop/cordis.patch.yml
+!/profiles/desktop/cordis.yml
+!/profiles/desktop/pnpm-lock.yaml
+!/profiles/desktop/pnpm-workspace.yaml
+!/.gitignore
